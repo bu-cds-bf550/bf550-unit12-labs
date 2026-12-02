@@ -7,7 +7,7 @@ Nothing here is submitted and nothing here is graded.
 
 | Lab | Notebook | Meetings |
 |---|---|---|
-| Unit 12 lab · Clustering | `unit-12.ipynb` |  |
+| Unit 12 lab · Clustering | `unit-12.ipynb` | Wed Dec 2 · Fri Dec 4 · Mon Dec 7 |
 
 ## Run them
 
